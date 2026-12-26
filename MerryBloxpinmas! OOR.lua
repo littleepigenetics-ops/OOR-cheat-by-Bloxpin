@@ -43,7 +43,7 @@ local Rayfield = loadstring(game:HttpGet(
 
 local Window = Rayfield:CreateWindow({
     Name = "BLOXPINS OF ROBLOXIA V5.0",
-    LoadingTitle = "Merry Christmas!",
+    LoadingTitle = "Bloxpin's script is the best!",
     LoadingSubtitle = "- Bloxpin",
     ConfigurationSaving = {
         Enabled = false
@@ -1365,8 +1365,8 @@ Settings:CreateButton({
         SetNoclip(false)
 
         Rayfield:Notify({
-            Title = "GET OFF ME!!!",
-            Content = "All automation stopped.",
+            Title = "Notification",
+            Content = "automation stopped.",
             Duration = 3
         })
     end
@@ -1375,7 +1375,7 @@ Settings:CreateButton({
 -- STARTUP
 
 Rayfield:Notify({
-    Title = "Bloxpin's Message",
+    Title = "Bloxpin's Notice",
     Content = "Main, Combat AI, Outlaw, Fun, Visual and mobile actions loaded.",
     Duration = 5
 })
